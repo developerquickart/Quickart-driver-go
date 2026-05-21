@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346151229285",
+    "project_id": "quickart-go-driver",
+    "storage_bucket": "quickart-go-driver.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346151229285:android:4870dac807010901aa338c",
+        "android_client_info": {
+          "package_name": "com.quickart.drivergo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeviAKRyj1FrKmrnKK-qebpQJGih15oDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
