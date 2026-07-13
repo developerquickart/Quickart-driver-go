@@ -1,7 +1,7 @@
 #!/bin/sh
 # This is a generated file; do not edit or check into version control.
-export "FLUTTER_ROOT=/Users/macminim4/development/flutter"
-export "FLUTTER_APPLICATION_PATH=/Users/macminim4/Work/Flutter/Quickart/Quickart-driver-go-app"
+export "FLUTTER_ROOT=/Users/admin/Documents/flutter"
+export "FLUTTER_APPLICATION_PATH=/Users/admin/Work/Flutter/Quickart/Go Driver/Quickart-driver-go"
 export "COCOAPODS_PARALLEL_CODE_SIGN=true"
 export "FLUTTER_TARGET=lib/main.dart"
 export "FLUTTER_BUILD_DIR=build"

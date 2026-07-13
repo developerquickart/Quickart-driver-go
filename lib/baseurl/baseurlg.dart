@@ -5,8 +5,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 //  String imagebaseUrl1 = 'https://admin.quickart.ae/';
 //  String imagebaseUrl1 = 'https://demoadmin.quickart.ae/';
 //Go orders...G1
-String imagebaseUrl1 = 'https://zap-admin-production.up.railway.app/';
-String zaporderBaseURL = 'https://zap-admin-production.up.railway.app/api/';
+String imagebaseUrl1 = 'https://godriver-node-production.up.railway.app/driver/';
+String zaporderBaseURL = 'https://godriver-node-production.up.railway.app/driver/api/';
+String godriverBaseURL = 'https://godriver-node-production.up.railway.app/driver/';
 
 var dBoyLat;
 var dBoyLng;

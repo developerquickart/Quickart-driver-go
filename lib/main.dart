@@ -156,8 +156,17 @@ class _DeliveryBoyLoginState extends State<DeliveryBoyLogin> {
       child: BlocBuilder<LanguageCubit, Locale>(
         builder: (_, locale) {
           return MaterialApp(
+            
             navigatorKey: navigatorKey,
             debugShowCheckedModeBanner: false,
+            builder: (context, child) {
+              return MediaQuery(
+                data: MediaQuery.of(context).copyWith(
+                  textScaler: const TextScaler.linear(1.0),
+                ),
+                child: child!,
+              );
+            },
             localizationsDelegates: [
               const AppLocalizationsDelegate(),
               GlobalMaterialLocalizations.delegate,
@@ -217,7 +226,16 @@ class _DeliveryBoyHomeState extends State<DeliveryBoyHome> {
           return MaterialApp(
             navigatorKey: navigatorKey,
             title: "Quickart Driver",
+            
             debugShowCheckedModeBanner: false,
+            builder: (context, child) {
+              return MediaQuery(
+                data: MediaQuery.of(context).copyWith(
+                  textScaler: const TextScaler.linear(1.0),
+                ),
+                child: child!,
+              );
+            },
             localizationsDelegates: [
               const AppLocalizationsDelegate(),
               GlobalMaterialLocalizations.delegate,
